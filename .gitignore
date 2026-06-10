@@ -34,3 +34,6 @@ apps/api/prisma/migrations/dev.db*
 # misc
 *.tsbuildinfo
 coverage/
+
+# autobuild-setup scratch (do not commit)
+.obvious-install/
